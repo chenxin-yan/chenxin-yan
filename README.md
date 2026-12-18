@@ -5,6 +5,8 @@
 a shortlist of the things i built:
 
 - 🍞 [Crust](https://crustjs.com/) - a cool typescript framework for building CLIs for humans and agents
+- 🩵 [Cy](https://github.com/chenxin-yan/cyanlabs) (WIP) - a cool personal OS i'm building for exactly one user (me) to keep my tasks, notes, calendar and email in one place
+- 🔍 [inspex](https://github.com/chenxin-yan/inspex) - a cool typescript content mapper that lets you `import type` straight from an OpenAPI spec. no codegen step
 - 🧬 [Mitome](https://mitome.sh/) (WIP) - a cool agent framework giving you all the primitives for building agent harness that runs everywhere
 - 🎛️ [herdr-micro](https://github.com/chenxin-yan/herdr-micro) - a cool physical macropad deck for monitoring and controlling coding agents
 - 🏷️ [footnote.nvim](https://github.com/chenxin-yan/footnote.nvim) - a cool neovim plugin for working with markdown footnotes if you are still writing docs by hand like a moron
