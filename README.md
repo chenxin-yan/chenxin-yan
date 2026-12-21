@@ -4,11 +4,11 @@
 
 a shortlist of the things i built:
 
-- 🍞 [Crust](https://crustjs.com/) - a cool typescript framework for building CLIs for humans and agents
-- 🩵 [Cyanlabs](https://github.com/chenxin-yan/cyanlabs) - a collection of cool software i'm building for myself
+- 🍞 [crustjs](https://crustjs.com/) - a cool typescript framework for building CLIs for humans and agents
+- 🩵 [cyanlabs](https://github.com/chenxin-yan/cyanlabs) - a collection of cool software i'm building for myself
   - **Cy** (WIP) - a personal OS for exactly one user (me)
 - 🔍 [inspex](https://github.com/chenxin-yan/inspex) - a cool typescript content mapper that lets you `import type` straight from spec files such as OpenAPI spec without codegen step
-- 🧬 [Mitome](https://mitome.sh/) (WIP) - a cool agent framework giving you all the primitives for building agent harness that runs everywhere
+- 🧬 [mitome](https://mitome.sh/) (WIP) - a cool agent framework giving you all the primitives for building agent harness that runs everywhere
 - 🏷️ [footnote.nvim](https://github.com/chenxin-yan/footnote.nvim) - a cool neovim plugin for working with markdown footnotes if you are still writing docs by hand like a moron
 
 find me on [x](https://x.com/chenxinyan04) and check out my [dotfiles](https://github.com/chenxin-yan/nix-dotfiles) to learn more about how i use my computers. i use neovim btw. i use nixos btw. i use pi btw.
