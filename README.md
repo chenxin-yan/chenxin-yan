@@ -8,7 +8,7 @@ a shortlist of the things i built:
 - 🩵 [cyanlabs](https://github.com/chenxin-yan/cyanlabs) - a collection of cool software i'm building for myself
   - **Cy** (WIP) - a personal OS for exactly one user (me)
 - 🔍 [inspex](https://github.com/chenxin-yan/inspex) - a cool typescript content mapper to `import type` straight from specs like OpenAPI
-- 🪨 [fudokit](https://github.com/chenxin-yan/fudokit) (WIP) - a cool typescript formal verification toolkit for checking your program
+- 🪨 [fudokit](https://github.com/chenxin-yan/fudokit) (WIP) - a cool typescript formal verification toolkit for checking your programs
 - 🧬 [mitome](https://mitome.sh/) (WIP) - a cool agent framework giving you all the primitives for building agent harness that runs everywhere
 - 🏷️ [footnote.nvim](https://github.com/chenxin-yan/footnote.nvim) - a cool neovim plugin for working with markdown footnotes if you are still writing docs by hand like a moron
 
