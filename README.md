@@ -5,7 +5,7 @@
 a shortlist of the things i built:
 
 - 🍞 [crustjs](https://crustjs.com/) - a cool typescript framework for building CLIs for humans and agents
-- 🩵 [cyanlabs](https://github.com/chenxin-yan/cyanlabs) - a collection of cool software i'm building for myself
+- 🧪 [cyanlabs](https://github.com/chenxin-yan/cyanlabs) - a collection of cool software i'm building for myself
   - **Cy** (WIP) - a personal OS for exactly one user (me)
 - 🔍 [inspex](https://github.com/chenxin-yan/inspex) - a cool typescript content mapper to `import type` straight from specs like OpenAPI
 - 🪨 [fudokit](https://github.com/chenxin-yan/fudokit) (WIP) - a cool typescript formal verification toolkit for checking your programs
