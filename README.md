@@ -15,8 +15,5 @@ a shortlist of the things i built:
 find me on [x](https://x.com/chenxinyan04) and check out my [dotfiles](https://github.com/chenxin-yan/nix-dotfiles) to learn more about how i use my computers. i use neovim btw. i use nixos btw. i use pi btw.
 
 <picture>
-  <img height="180" src="https://github-readme-stats-rho-eosin.vercel.app/api?username=chenxin-yan&show_icons=true&hide_border=true&theme=catppuccin_mocha" alt="GitHub stats" />
-</picture>
-<picture>
   <img height="180" src="https://github-readme-stats-rho-eosin.vercel.app/api/top-langs?username=chenxin-yan&layout=compact&langs_count=8&card_width=320&hide_border=true&theme=catppuccin_mocha" alt="Top languages" />
 </picture>
